@@ -53,6 +53,7 @@
   height: 1px;
   overflow: hidden;
   padding: 0;
+  // biome-ignore lint/complexity/noImportantStyles: Clipping requires absolute positioning even when another class sets position.
   position: absolute !important;
   width: 1px;
 }

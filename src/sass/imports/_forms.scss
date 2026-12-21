@@ -38,14 +38,6 @@ textarea {
   max-width: 100%;
   padding: 0.75em 0;
   width: 100%;
-
-  &:focus {
-    outline: 0;
-  }
-
-  .palette-dark & {
-    border-color: functions.palette(charcoal-light-7);
-  }
 }
 
 option {
@@ -133,6 +125,24 @@ option {
     .palette-dark & {
       border-bottom-color: functions.palette(charcoal-light-25);
     }
+  }
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="search"],
+input[type="url"],
+select,
+textarea {
+  &:focus {
+    outline: 0;
+  }
+
+  .palette-dark & {
+    border-color: functions.palette(charcoal-light-7);
   }
 }
 

@@ -17,6 +17,11 @@
   margin-bottom: 0;
 }
 
+.post-subtitle {
+  font-size: 1.33333em;
+  line-height: 1.4;
+}
+
 .page-subtitle,
 .post-subtitle {
   color: functions.palette(charcoal-light-40);
@@ -25,11 +30,6 @@
   .palette-dark & {
     color: functions.palette(charcoal-light-25);
   }
-}
-
-.post-subtitle {
-  font-size: 1.33333em;
-  line-height: 1.4;
 }
 
 .post-meta {
@@ -95,6 +95,7 @@
 
     a {
       border: 0;
+      // biome-ignore lint/complexity/noImportantStyles: Post title links inherit the heading color in every palette and link state.
       color: inherit !important;
     }
   }

@@ -16,12 +16,7 @@ export type SeoPage = {
 };
 
 export type PageType =
-  | 'page'
-  | 'advanced'
-  | 'blog'
-  | 'post'
-  | 'portfolio'
-  | 'project';
+  'page' | 'advanced' | 'blog' | 'post' | 'portfolio' | 'project';
 
 export type PageRaw = {
   title: string;
