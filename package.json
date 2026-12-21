@@ -46,18 +46,18 @@
   "dependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/react": "^7.1.10",
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/sitemap": "^3.7.8",
     "@fontsource-variable/karla": "^5.3.1",
     "astro": "^7.4.14",
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
     "gray-matter": "^4.0.3",
-    "html-react-parser": "^6.1.12",
+    "html-react-parser": "^6.1.13",
     "lodash-es": "^4.18.1",
-    "marked": "^18.4.0",
+    "marked": "^18.4.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sass": "^1.108.2"
+    "sass": "^1.109.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
