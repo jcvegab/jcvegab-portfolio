@@ -5,15 +5,6 @@
  */
 .project {
   margin-bottom: 1.66667em;
-
-  .project-link {
-    border: 0;
-    color: functions.palette(charcoal);
-
-    .palette-dark & {
-      color: #fff;
-    }
-  }
 }
 
 .project-header {
@@ -71,6 +62,15 @@
 .project-link {
   display: block;
   position: relative;
+
+  .project & {
+    border: 0;
+    color: functions.palette(charcoal);
+
+    .palette-dark & {
+      color: #fff;
+    }
+  }
 
   &:hover,
   &:focus {

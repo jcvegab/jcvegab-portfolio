@@ -80,10 +80,6 @@
     left: 0;
     position: absolute;
     width: 100%;
-
-    .palette-dark & {
-      border-color: functions.palette(charcoal-light-7);
-    }
   }
 
   &:before {
@@ -94,6 +90,11 @@
   &:after {
     border-top: 0;
     bottom: 0;
+  }
+
+  .palette-dark &:before,
+  .palette-dark &:after {
+    border-color: functions.palette(charcoal-light-7);
   }
 }
 
@@ -160,22 +161,6 @@
     transition: 0.3s ease;
     -webkit-transition: 0.3s ease;
     width: 100%;
-
-    .accent-green & {
-      border-color: functions.palette(accent-green);
-    }
-
-    .accent-blue & {
-      border-color: functions.palette(accent-blue);
-    }
-
-    .accent-violet & {
-      border-color: functions.palette(accent-violet);
-    }
-
-    .accent-yellow & {
-      border-color: functions.palette(accent-yellow);
-    }
   }
 
   &:before {
@@ -186,6 +171,26 @@
   &:after {
     border-top: 0;
     bottom: 0;
+  }
+
+  .accent-green &:before,
+  .accent-green &:after {
+    border-color: functions.palette(accent-green);
+  }
+
+  .accent-blue &:before,
+  .accent-blue &:after {
+    border-color: functions.palette(accent-blue);
+  }
+
+  .accent-violet &:before,
+  .accent-violet &:after {
+    border-color: functions.palette(accent-violet);
+  }
+
+  .accent-yellow &:before,
+  .accent-yellow &:after {
+    border-color: functions.palette(accent-yellow);
   }
 }
 

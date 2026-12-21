@@ -1,10 +1,5 @@
 export type FormFieldInputType =
-  | 'checkbox'
-  | 'select'
-  | 'textarea'
-  | 'default'
-  | 'text'
-  | 'email';
+  'checkbox' | 'select' | 'textarea' | 'default' | 'text' | 'email';
 
 export type FormFieldItem = {
   input_type?: FormFieldInputType;

@@ -27,6 +27,7 @@
 
   a {
     border: 0;
+    // biome-ignore lint/complexity/noImportantStyles: Branding links inherit the title color in every palette and link state.
     color: inherit !important;
   }
 }

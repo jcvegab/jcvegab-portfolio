@@ -13,33 +13,6 @@
   }
 }
 
-.site-footer {
-  a:not(.button) {
-    color: inherit;
-
-    &:hover,
-    &:focus {
-      color: functions.palette(accent);
-
-      .accent-green & {
-        color: functions.palette(accent-green);
-      }
-
-      .accent-blue & {
-        color: functions.palette(accent-blue);
-      }
-
-      .accent-violet & {
-        color: functions.palette(accent-violet);
-      }
-
-      .accent-yellow & {
-        color: functions.palette(accent-yellow);
-      }
-    }
-  }
-}
-
 .site-info,
 .social-links {
   -webkit-box-align: center;
@@ -76,6 +49,33 @@
 
   .icon {
     font-size: 18px;
+  }
+}
+
+.site-footer {
+  a:not(.button) {
+    color: inherit;
+
+    &:hover,
+    &:focus {
+      color: functions.palette(accent);
+
+      .accent-green & {
+        color: functions.palette(accent-green);
+      }
+
+      .accent-blue & {
+        color: functions.palette(accent-blue);
+      }
+
+      .accent-violet & {
+        color: functions.palette(accent-violet);
+      }
+
+      .accent-yellow & {
+        color: functions.palette(accent-yellow);
+      }
+    }
   }
 }
 
